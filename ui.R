@@ -266,6 +266,6 @@ shinyUI(tagList(
     )
   ),
 
-  julspecial(figur = "raket", ljus_farger = c("#8edded", "#b6f0fd", "#c8102e", "#ffd378"))
+  sasongspynt(app_namn = "brp_plus")
 
 )) # shinyUI / tagList
